@@ -39,7 +39,7 @@
     "puppeteer-core": "^25.14.0",
     "typescript": "^6.0.2",
     "typescript-eslint": "^8.71.2",
-    "vite": "^8.3.4",
+    "vite": "^8.4.4",
     "vue-tsc": "^3.3.13"
   }
 }
